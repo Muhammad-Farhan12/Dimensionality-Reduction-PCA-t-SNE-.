@@ -15,11 +15,5 @@ Dataset ini memuat data penjualan game, platform rilis, tahun rilis, genre, sert
    - Mengubah data kategorikal (seperti `Platform` dan `Genre`) menjadi format numerik menggunakan teknik *One-Hot Encoding*.
 3. **Data Splitting & Scaling:** Membagi data menjadi *Training Set* dan *Test Set*, serta melakukan standardisasi fitur (StandardScaler).
 4. **Modeling:** Melatih data menggunakan algoritma klasifikasi (Logistic Regression / Support Vector Machine).
-
-## Hasil dan Evaluasi
-Berdasarkan hasil pengujian model pada *Test Set*, model klasifikasi berhasil mendapatkan performa sebagai berikut:
-- **Akurasi:** [Masukkan persentase akurasi di sini, misal: 85%]
-- **Confusion Matrix Analysis:** Model berpotensi mengalami sedikit kesalahan pada *False Positive* (menebak game populer, padahal aslinya tidak laku) atau *False Negative*. Secara keseluruhan, model sudah cukup baik dalam membedakan karakteristik game yang sukses di pasaran secara global.
-
 ---
 *Dibuat menggunakan Python di Google Colab.*
